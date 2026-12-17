@@ -1,5 +1,5 @@
 /* 
- * Operating Systems  (2INC0)  Practical Assignment.
+ * Operating Systems Practical Assignment.
  * Condition Variables Application.
  */
  
