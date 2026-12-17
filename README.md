@@ -1,6 +1,6 @@
 # OS-project
 
-My team's C solutions to the three practical assignments of the TU/e Operating Systems course (2INC0):
+My team's C solutions to three university Operating Systems engineering projects in C:
 a traffic-intersection simulation with POSIX threads and semaphores, a router/worker system that passes
 jobs over POSIX message queues, and an ordered producer/consumer buffer built on condition variables.
 
